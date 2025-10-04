@@ -7,6 +7,7 @@ import BlogsPage from './Pages/Blogs'
 import BlogPostPage from './Pages/SingleBlog'
 import About from './Pages/About'
 import Contact from './Pages/Contact'
+import ScrollToTop from './Components/ScrollToTop'
 
 function App() {
 
