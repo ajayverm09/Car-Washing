@@ -14,6 +14,7 @@ function App() {
     <>
       <div className='overflow-hidden'>
         <BrowserRouter>
+        <ScrollToTop/>
         <Navbar/>
         <Routes>
           <Route path='/' element={<Home/>}/>
